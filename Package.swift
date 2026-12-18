@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "FaceCoreBasic",
-            targets: ["FaceCoreBasicStage"]),
+            targets: ["FaceCoreBasicNightly"]),
     ],
     targets: [
         .binaryTarget(
-            name: "FaceCoreBasicStage",
-            url: "https://pods.regulaforensics.com/Stage/FaceCoreBasicStage/8.6.2971/FaceCoreBasicStage-8.6.2971.zip",
-            checksum: "02ffe54501964f3d106effbff25148c3172a998c4ebc5c93774b956466a2f794"),
+            name: "FaceCoreBasicNightly",
+            url: "https://pods.regulaforensics.com/Nightly/FaceCoreBasicNightly/8.6.2973/FaceCoreBasicNightly-8.6.2973.zip",
+            checksum: "e8b3eb01b1700f00db98e791e07c4cbfad957f2226e4079613a888dc308f8328"),
     ]
 )
